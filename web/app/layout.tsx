@@ -5,7 +5,7 @@ import { Footer } from "./components/Footer"
 export const metadata: Metadata = {
   title: "BaselineMS gait pipeline",
   description:
-    "On-device IMU gait analysis pipeline (Madgwick orientation + ZUPT stride integration) validated against four public motion-capture-anchored gait datasets.",
+    "On-device IMU gait analysis pipeline (Madgwick orientation + ZUPT stride integration) validated against three public gait datasets, with a fourth pending.",
 }
 
 export default function RootLayout({

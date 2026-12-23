@@ -15,8 +15,8 @@ export function Hero() {
           gait module turns 30 seconds of phone-pocket IMU data into cadence,
           stride length, and step time variability via a from-scratch Madgwick
           orientation filter and a Zero-Velocity-Update stride integrator. This
-          page reports the pipeline&rsquo;s accuracy across four public motion-capture-anchored
-          gait datasets covering roughly 110 unique participants.
+          page reports the pipeline&rsquo;s accuracy across three public gait
+          datasets (a fourth is pending) covering 90 unique participants.
         </p>
         <div className="flex gap-6 text-sm">
           <a href="https://github.com/MustafaNazeer/BaselineMS">View source on GitHub</a>
